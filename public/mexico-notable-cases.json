@@ -1,0 +1,109 @@
+{
+  "cases": [
+    {
+      "id": "coyame-1974",
+      "date": "1974-08-25",
+      "year": 1974,
+      "title": "Incidente Coyame",
+      "location": "Coyame, Chihuahua",
+      "state_name": "Chihuahua",
+      "state_code": 8,
+      "lat": 29.235,
+      "lon": -104.998,
+      "shape": "disco",
+      "summary": "Reportes de colisión aérea entre un objeto no identificado y una aeronave Cessna 180 cerca de Coyame. Radar de EE.UU. en Texas detectó un objeto viajando a más de 2,400 km/h sobre el Golfo de México. Unidades del Ejército Mexicano llegaron al sitio y reportaron un disco metálico de ~6 metros de diámetro sin marcas de propulsión.",
+      "source": "Investigación de Noe Torres y Ruben Uriarte",
+      "evidence_level": "hemerografico",
+      "evidence_label": "Hemerográfico"
+    },
+    {
+      "id": "eclipse-1991",
+      "date": "1991-07-11",
+      "year": 1991,
+      "title": "Avistamientos del Eclipse Solar",
+      "location": "Ciudad de México (y nivel nacional)",
+      "state_name": "Distrito Federal",
+      "state_code": 9,
+      "lat": 19.4326,
+      "lon": -99.1332,
+      "shape": "orbes luminosos",
+      "summary": "Durante el eclipse total de sol, cientos de testigos en la Ciudad de México reportaron objetos aéreos maniobrando erráticamente. Múltiples grabaciones independientes, incluyendo el video de Luis Lara que muestra al menos 5 orbes luminosos moviéndose en formación contra el fondo del eclipse sin propulsión visible.",
+      "source": "Grabaciones múltiples de testigos; difusión por Jaime Maussán",
+      "evidence_level": "ciudadano",
+      "evidence_label": "Ciudadano masivo"
+    },
+    {
+      "id": "campeche-2004",
+      "date": "2004-03-05",
+      "year": 2004,
+      "title": "Incidente FLIR — Fuerza Aérea Mexicana",
+      "location": "Golfo de Campeche",
+      "state_name": "Campeche",
+      "state_code": 4,
+      "lat": 19.85,
+      "lon": -92.47,
+      "shape": "formación de 11 objetos",
+      "summary": "Aeronave Merlin C26A de la FAM equipada con cámaras FLIR grabó 11 objetos luminosos en formación durante una patrulla antinarcóticos. Los objetos, invisibles a simple vista, siguieron la aeronave y aceleraron fuera del alcance del radar. Investigadores posteriores sugirieron que podrían ser reflejos térmicos de plataformas petroleras.",
+      "source": "Secretaría de la Defensa Nacional (SEDENA) / Fuerza Aérea Mexicana",
+      "evidence_level": "oficial",
+      "evidence_label": "Oficial (FAM/SEDENA)"
+    },
+    {
+      "id": "popocatepetl-2012",
+      "date": "2012-10-26",
+      "year": 2012,
+      "title": "Objeto cilíndrico en Popocatépetl",
+      "location": "Volcán Popocatépetl, Puebla",
+      "state_name": "Puebla",
+      "state_code": 21,
+      "lat": 19.0225,
+      "lon": -98.6278,
+      "shape": "cilindro",
+      "summary": "Cámaras de Televisa monitoreando el volcán desde Altzomoni captaron un objeto brillante y cilíndrico descendiendo hacia el cráter durante una emisión de ceniza y lava. El objeto aparentó desacelerar antes del impacto, lo que generó especulación sobre navegación deliberada. Transmitido en el segmento de Joaquín López-Dóriga.",
+      "source": "Cámaras de monitoreo de Televisa",
+      "evidence_level": "hemerografico",
+      "evidence_label": "Hemerográfico"
+    },
+    {
+      "id": "valle-hermoso-2022",
+      "date": "2022-08-01",
+      "year": 2022,
+      "title": "Encuentros de Juanito Juan",
+      "location": "Valle Hermoso, Tamaulipas",
+      "state_name": "Tamaulipas",
+      "state_code": 28,
+      "lat": 25.674,
+      "lon": -97.814,
+      "shape": "esfera metálica",
+      "summary": "Juanito Juan, mecánico de Valle Hermoso, reportó avistamientos frecuentes de esferas metálicas no identificadas desde agosto 2022, con encuentros hasta 3 veces por semana. En agosto 2023 reportó un encuentro cercano donde una esfera apareció dentro de su hogar.",
+      "source": "Reportes ciudadanos / Grokipedia",
+      "evidence_level": "ciudadano",
+      "evidence_label": "Ciudadano individual"
+    },
+    {
+      "id": "orizaba-2025",
+      "date": "2025-08-01",
+      "year": 2025,
+      "title": "Esfera sobre Pico de Orizaba",
+      "location": "Pico de Orizaba (Citlaltépetl), Veracruz",
+      "state_name": "Veracruz de Ignacio de la Llave",
+      "state_code": 30,
+      "lat": 19.0303,
+      "lon": -97.2683,
+      "shape": "esfera",
+      "summary": "Reporte aislado de un objeto esférico brillante flotando sobre la cumbre del Pico de Orizaba (Citlaltépetl).",
+      "source": "Reporte ciudadano",
+      "evidence_level": "ciudadano",
+      "evidence_label": "Ciudadano individual"
+    }
+  ],
+  "metadata": {
+    "total": 6,
+    "sources": ["Grokipedia", "SEDENA/FAM", "Televisa", "Investigadores independientes"],
+    "evidence_levels": {
+      "oficial": "Datos de fuentes gubernamentales o militares",
+      "hemerografico": "Documentado en prensa o medios de comunicación",
+      "ciudadano": "Reportes de testigos civiles"
+    }
+  }
+}
